@@ -1,2 +1,11 @@
-# juce-gain-plugin
-Beginner audio plugin built with JUCE and C++ to learn audio processing and DSP fundamentals
+# JUCE Gain Plugin
+
+This project documents my journey learning C++ and JUCE to build audio software.
+
+## Goals
+- Learn JUCE plugin structure
+- Understand audio processing basics
+- Build a functional gain plugin
+
+## Status
+In progress
